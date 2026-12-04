@@ -1,0 +1,25 @@
+enable
+configure terminal
+hostname SW1
+no ip domain-lookup
+vlan 10
+name PLANA
+exit
+interface range fa0/1 - 3
+switchport mode access
+switchport access vlan 10
+exit
+interface range fa0/4 - 5
+switchport mode access
+switchport access vlan 10
+exit
+interface range fa0/8 - 12
+switchport mode access
+switchport access vlan 10
+exit
+interface gigabitEthernet0/1
+switchport mode access
+switchport access vlan 10
+exit
+end
+write memory

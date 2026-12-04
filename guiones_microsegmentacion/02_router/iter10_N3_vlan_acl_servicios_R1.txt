@@ -1,0 +1,56 @@
+enable
+configure terminal
+hostname R1
+no ip domain-lookup
+ip access-list extended ACL_U_IN
+permit udp any eq 68 any eq 67
+permit udp 10.1.10.0 0.0.0.255 host 10.1.30.12 eq 53
+permit tcp 10.1.10.0 0.0.0.255 host 10.1.30.11 eq 80
+deny ip any any
+exit
+ip access-list extended ACL_T_IN
+permit udp any eq 68 any eq 67
+permit udp 10.1.20.0 0.0.0.255 host 10.1.30.12 eq 53
+permit tcp 10.1.20.0 0.0.0.255 host 10.1.30.11 eq 80
+permit tcp 10.1.20.0 0.0.0.255 host 10.1.30.13 eq 80
+permit icmp 10.1.20.0 0.0.0.255 10.1.30.0 0.0.0.255 echo
+deny ip any any
+exit
+ip access-list extended ACL_S_IN
+permit icmp any any echo-reply
+permit tcp any any established
+permit udp any eq 53 any
+deny ip any any
+exit
+ip dhcp excluded-address 10.1.10.1 10.1.10.19
+ip dhcp pool POOL-USUARIOS
+network 10.1.10.0 255.255.255.0
+default-router 10.1.10.1
+dns-server 10.1.30.12
+exit
+ip dhcp excluded-address 10.1.20.1 10.1.20.19
+ip dhcp pool POOL-TI
+network 10.1.20.0 255.255.255.0
+default-router 10.1.20.1
+dns-server 10.1.30.12
+exit
+interface GigabitEthernet0/0
+no shutdown
+exit
+interface GigabitEthernet0/0.10
+encapsulation dot1Q 10
+ip address 10.1.10.1 255.255.255.0
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.20
+encapsulation dot1Q 20
+ip address 10.1.20.1 255.255.255.0
+ip access-group ACL_T_IN in
+exit
+interface GigabitEthernet0/0.30
+encapsulation dot1Q 30
+ip address 10.1.30.1 255.255.255.0
+ip access-group ACL_S_IN in
+exit
+end
+write memory

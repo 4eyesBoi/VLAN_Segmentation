@@ -1,0 +1,16 @@
+enable
+configure terminal
+hostname R1
+no ip domain-lookup
+ip dhcp excluded-address 10.0.0.1 10.0.0.19
+ip dhcp pool POOL-PLANA
+network 10.0.0.0 255.255.255.0
+default-router 10.0.0.1
+dns-server 10.0.0.12
+exit
+interface GigabitEthernet0/0
+ip address 10.0.0.1 255.255.255.0
+no shutdown
+exit
+end
+write memory

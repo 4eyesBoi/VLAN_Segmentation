@@ -1,0 +1,23 @@
+! ===== Desde PC1 (host comprometido) =====
+ping -n 1 10.4.0.34
+ping -n 1 10.4.0.38
+ping -n 1 10.4.0.14
+ping -n 1 10.4.0.18
+ping -n 1 10.4.0.2
+ping -n 1 10.4.0.6
+ping -n 1 10.4.0.10
+! ===== Desde TI1 (host comprometido) =====
+ping -n 1 10.4.0.30
+ping -n 1 10.4.0.34
+ping -n 1 10.4.0.18
+ping -n 1 10.4.0.22
+ping -n 1 10.4.0.2
+ping -n 1 10.4.0.6
+ping -n 1 10.4.0.10
+! ===== Desde SRV-WEB (host comprometido) =====
+ping -n 1 10.4.0.30
+ping -n 1 10.4.0.34
+ping -n 1 10.4.0.14
+ping -n 1 10.4.0.18
+ping -n 1 10.4.0.6
+ping -n 1 10.4.0.10

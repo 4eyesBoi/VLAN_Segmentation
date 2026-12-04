@@ -1,0 +1,79 @@
+enable
+configure terminal
+hostname SW1
+no ip domain-lookup
+vlan 101
+name SRV-WEB
+exit
+vlan 102
+name SRV-DNS
+exit
+vlan 103
+name SRV-APP
+exit
+vlan 104
+name TI1
+exit
+vlan 105
+name TI2
+exit
+vlan 108
+name PC1
+exit
+vlan 109
+name PC2
+exit
+vlan 110
+name PC3
+exit
+vlan 111
+name PC4
+exit
+vlan 112
+name PC5
+exit
+interface fa0/1
+switchport mode access
+switchport access vlan 101
+exit
+interface fa0/2
+switchport mode access
+switchport access vlan 102
+exit
+interface fa0/3
+switchport mode access
+switchport access vlan 103
+exit
+interface fa0/4
+switchport mode access
+switchport access vlan 104
+exit
+interface fa0/5
+switchport mode access
+switchport access vlan 105
+exit
+interface fa0/8
+switchport mode access
+switchport access vlan 108
+exit
+interface fa0/9
+switchport mode access
+switchport access vlan 109
+exit
+interface fa0/10
+switchport mode access
+switchport access vlan 110
+exit
+interface fa0/11
+switchport mode access
+switchport access vlan 111
+exit
+interface fa0/12
+switchport mode access
+switchport access vlan 112
+exit
+interface gigabitEthernet0/1
+switchport mode trunk
+exit
+end
+write memory

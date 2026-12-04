@@ -1,0 +1,178 @@
+enable
+configure terminal
+hostname R1
+no ip domain-lookup
+ip access-list extended ACL_U_IN
+permit udp any eq 68 any eq 67
+permit udp any host 10.4.0.6 eq 53
+permit tcp any host 10.4.0.2 eq 80
+deny ip any any
+exit
+ip access-list extended ACL_T_IN
+permit udp any eq 68 any eq 67
+permit udp any host 10.4.0.6 eq 53
+permit tcp any host 10.4.0.2 eq 80
+permit tcp any host 10.4.0.10 eq 80
+permit icmp any host 10.4.0.2 echo
+permit icmp any host 10.4.0.6 echo
+permit icmp any host 10.4.0.10 echo
+deny ip any any
+exit
+ip access-list extended ACL_S_IN
+permit icmp any any echo-reply
+permit tcp any any established
+permit udp any eq 53 any
+deny ip any any
+exit
+ip dhcp excluded-address 10.4.0.13
+ip dhcp pool TI1
+network 10.4.0.12 255.255.255.252
+default-router 10.4.0.13
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.17
+ip dhcp pool TI2
+network 10.4.0.16 255.255.255.252
+default-router 10.4.0.17
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.21
+ip dhcp pool TI3
+network 10.4.0.20 255.255.255.252
+default-router 10.4.0.21
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.29
+ip dhcp pool PC1
+network 10.4.0.28 255.255.255.252
+default-router 10.4.0.29
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.33
+ip dhcp pool PC2
+network 10.4.0.32 255.255.255.252
+default-router 10.4.0.33
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.37
+ip dhcp pool PC3
+network 10.4.0.36 255.255.255.252
+default-router 10.4.0.37
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.41
+ip dhcp pool PC4
+network 10.4.0.40 255.255.255.252
+default-router 10.4.0.41
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.45
+ip dhcp pool PC5
+network 10.4.0.44 255.255.255.252
+default-router 10.4.0.45
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.49
+ip dhcp pool PC6
+network 10.4.0.48 255.255.255.252
+default-router 10.4.0.49
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.53
+ip dhcp pool PC7
+network 10.4.0.52 255.255.255.252
+default-router 10.4.0.53
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.57
+ip dhcp pool PC8
+network 10.4.0.56 255.255.255.252
+default-router 10.4.0.57
+dns-server 10.4.0.6
+exit
+ip dhcp excluded-address 10.4.0.61
+ip dhcp pool PC9
+network 10.4.0.60 255.255.255.252
+default-router 10.4.0.61
+dns-server 10.4.0.6
+exit
+interface GigabitEthernet0/0
+no shutdown
+exit
+interface GigabitEthernet0/0.101
+encapsulation dot1Q 101
+ip address 10.4.0.1 255.255.255.252
+ip access-group ACL_S_IN in
+exit
+interface GigabitEthernet0/0.102
+encapsulation dot1Q 102
+ip address 10.4.0.5 255.255.255.252
+ip access-group ACL_S_IN in
+exit
+interface GigabitEthernet0/0.103
+encapsulation dot1Q 103
+ip address 10.4.0.9 255.255.255.252
+ip access-group ACL_S_IN in
+exit
+interface GigabitEthernet0/0.104
+encapsulation dot1Q 104
+ip address 10.4.0.13 255.255.255.252
+ip access-group ACL_T_IN in
+exit
+interface GigabitEthernet0/0.105
+encapsulation dot1Q 105
+ip address 10.4.0.17 255.255.255.252
+ip access-group ACL_T_IN in
+exit
+interface GigabitEthernet0/0.106
+encapsulation dot1Q 106
+ip address 10.4.0.21 255.255.255.252
+ip access-group ACL_T_IN in
+exit
+interface GigabitEthernet0/0.108
+encapsulation dot1Q 108
+ip address 10.4.0.29 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.109
+encapsulation dot1Q 109
+ip address 10.4.0.33 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.110
+encapsulation dot1Q 110
+ip address 10.4.0.37 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.111
+encapsulation dot1Q 111
+ip address 10.4.0.41 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.112
+encapsulation dot1Q 112
+ip address 10.4.0.45 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.113
+encapsulation dot1Q 113
+ip address 10.4.0.49 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.114
+encapsulation dot1Q 114
+ip address 10.4.0.53 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.115
+encapsulation dot1Q 115
+ip address 10.4.0.57 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+interface GigabitEthernet0/0.116
+encapsulation dot1Q 116
+ip address 10.4.0.61 255.255.255.252
+ip access-group ACL_U_IN in
+exit
+end
+write memory

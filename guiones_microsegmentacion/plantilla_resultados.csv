@@ -1,0 +1,426 @@
+﻿iteracion,nivel,origen_comprometido,destino,clase_destino,tamano_clase,tipo_prueba,ip_destino_esperada,comando,observado
+10,N0_plana,PC1,PC2,U,4,ICMP,10.0.0.23,ping -n 1 10.0.0.23,ALCANZABLE
+10,N0_plana,PC1,PC3,U,4,ICMP,10.0.0.24,ping -n 1 10.0.0.24,ALCANZABLE
+10,N0_plana,PC1,PC4,U,4,ICMP,10.0.0.25,ping -n 1 10.0.0.25,ALCANZABLE
+10,N0_plana,PC1,PC5,U,4,ICMP,10.0.0.26,ping -n 1 10.0.0.26,ALCANZABLE
+10,N0_plana,PC1,TI1,T,2,ICMP,10.0.0.20,ping -n 1 10.0.0.20,ALCANZABLE
+10,N0_plana,PC1,TI2,T,2,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+10,N0_plana,PC1,SRV-WEB,S,3,ICMP,10.0.0.11,ping -n 1 10.0.0.11,ALCANZABLE
+10,N0_plana,PC1,SRV-DNS,S,3,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+10,N0_plana,PC1,SRV-APP,S,3,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+10,N0_plana,TI1,PC1,U,5,ICMP,10.0.0.22,ping -n 1 10.0.0.22,ALCANZABLE
+10,N0_plana,TI1,PC2,U,5,ICMP,10.0.0.23,ping -n 1 10.0.0.23,ALCANZABLE
+10,N0_plana,TI1,PC3,U,5,ICMP,10.0.0.24,ping -n 1 10.0.0.24,ALCANZABLE
+10,N0_plana,TI1,PC4,U,5,ICMP,10.0.0.25,ping -n 1 10.0.0.25,ALCANZABLE
+10,N0_plana,TI1,PC5,U,5,ICMP,10.0.0.26,ping -n 1 10.0.0.26,ALCANZABLE
+10,N0_plana,TI1,TI2,T,1,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+10,N0_plana,TI1,SRV-WEB,S,3,ICMP,10.0.0.11,ping -n 1 10.0.0.11,ALCANZABLE
+10,N0_plana,TI1,SRV-DNS,S,3,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+10,N0_plana,TI1,SRV-APP,S,3,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+10,N0_plana,SRV-WEB,PC1,U,5,ICMP,10.0.0.22,ping -n 1 10.0.0.22,ALCANZABLE
+10,N0_plana,SRV-WEB,PC2,U,5,ICMP,10.0.0.23,ping -n 1 10.0.0.23,ALCANZABLE
+10,N0_plana,SRV-WEB,PC3,U,5,ICMP,10.0.0.24,ping -n 1 10.0.0.24,ALCANZABLE
+10,N0_plana,SRV-WEB,PC4,U,5,ICMP,10.0.0.25,ping -n 1 10.0.0.25,ALCANZABLE
+10,N0_plana,SRV-WEB,PC5,U,5,ICMP,10.0.0.26,ping -n 1 10.0.0.26,ALCANZABLE
+10,N0_plana,SRV-WEB,TI1,T,2,ICMP,10.0.0.20,ping -n 1 10.0.0.20,ALCANZABLE
+10,N0_plana,SRV-WEB,TI2,T,2,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+10,N0_plana,SRV-WEB,SRV-DNS,S,2,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+10,N0_plana,SRV-WEB,SRV-APP,S,2,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+10,N0_plana,PC1,SRV-WEB,S,3,HTTP,10.0.0.11,(desde el escritorio del equipo),OK
+10,N0_plana,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.0.0.12,(desde el escritorio del equipo),OK
+10,N0_plana,PC1,SRV-APP,S,3,HTTP,10.0.0.13,(desde el escritorio del equipo),OK
+10,N0_plana,TI1,SRV-WEB,S,3,HTTP,10.0.0.11,(desde el escritorio del equipo),OK
+10,N0_plana,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.0.0.12,(desde el escritorio del equipo),OK
+10,N0_plana,TI1,SRV-APP,S,3,HTTP,10.0.0.13,(desde el escritorio del equipo),OK
+10,N1_vlan_sin_acl,PC1,PC2,U,4,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,PC3,U,4,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,PC4,U,4,ICMP,10.1.10.23,ping -n 1 10.1.10.23,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,PC5,U,4,ICMP,10.1.10.24,ping -n 1 10.1.10.24,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,TI1,T,2,ICMP,10.1.20.20,ping -n 1 10.1.20.20,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,PC1,U,5,ICMP,10.1.10.20,ping -n 1 10.1.10.20,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,PC2,U,5,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,PC3,U,5,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,PC4,U,5,ICMP,10.1.10.23,ping -n 1 10.1.10.23,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,PC5,U,5,ICMP,10.1.10.24,ping -n 1 10.1.10.24,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,TI2,T,1,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+10,N1_vlan_sin_acl,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,PC1,U,5,ICMP,10.1.10.20,ping -n 1 10.1.10.20,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,PC2,U,5,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,PC3,U,5,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,PC4,U,5,ICMP,10.1.10.23,ping -n 1 10.1.10.23,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,PC5,U,5,ICMP,10.1.10.24,ping -n 1 10.1.10.24,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,TI1,T,2,ICMP,10.1.20.20,ping -n 1 10.1.20.20,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+10,N1_vlan_sin_acl,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+10,N1_vlan_sin_acl,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+10,N1_vlan_sin_acl,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+10,N1_vlan_sin_acl,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+10,N1_vlan_sin_acl,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+10,N1_vlan_sin_acl,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+10,N1_vlan_sin_acl,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+10,N2_vlan_acl_segmentos,PC1,PC2,U,4,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+10,N2_vlan_acl_segmentos,PC1,PC3,U,4,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+10,N2_vlan_acl_segmentos,PC1,PC4,U,4,ICMP,10.1.10.23,ping -n 1 10.1.10.23,ALCANZABLE
+10,N2_vlan_acl_segmentos,PC1,PC5,U,4,ICMP,10.1.10.24,ping -n 1 10.1.10.24,ALCANZABLE
+10,N2_vlan_acl_segmentos,PC1,TI1,T,2,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+10,N2_vlan_acl_segmentos,PC1,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+10,N2_vlan_acl_segmentos,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+10,N2_vlan_acl_segmentos,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+10,N2_vlan_acl_segmentos,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+10,N2_vlan_acl_segmentos,TI1,PC1,U,5,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+10,N2_vlan_acl_segmentos,TI1,PC2,U,5,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+10,N2_vlan_acl_segmentos,TI1,PC3,U,5,ICMP,10.1.10.22,ping -n 1 10.1.10.22,BLOQUEADO
+10,N2_vlan_acl_segmentos,TI1,PC4,U,5,ICMP,10.1.10.23,ping -n 1 10.1.10.23,BLOQUEADO
+10,N2_vlan_acl_segmentos,TI1,PC5,U,5,ICMP,10.1.10.24,ping -n 1 10.1.10.24,BLOQUEADO
+10,N2_vlan_acl_segmentos,TI1,TI2,T,1,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+10,N2_vlan_acl_segmentos,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+10,N2_vlan_acl_segmentos,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+10,N2_vlan_acl_segmentos,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+10,N2_vlan_acl_segmentos,SRV-WEB,PC1,U,5,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+10,N2_vlan_acl_segmentos,SRV-WEB,PC2,U,5,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+10,N2_vlan_acl_segmentos,SRV-WEB,PC3,U,5,ICMP,10.1.10.22,ping -n 1 10.1.10.22,BLOQUEADO
+10,N2_vlan_acl_segmentos,SRV-WEB,PC4,U,5,ICMP,10.1.10.23,ping -n 1 10.1.10.23,BLOQUEADO
+10,N2_vlan_acl_segmentos,SRV-WEB,PC5,U,5,ICMP,10.1.10.24,ping -n 1 10.1.10.24,BLOQUEADO
+10,N2_vlan_acl_segmentos,SRV-WEB,TI1,T,2,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+10,N2_vlan_acl_segmentos,SRV-WEB,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+10,N2_vlan_acl_segmentos,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+10,N2_vlan_acl_segmentos,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+10,N2_vlan_acl_segmentos,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+10,N2_vlan_acl_segmentos,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+10,N2_vlan_acl_segmentos,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+10,N2_vlan_acl_segmentos,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+10,N2_vlan_acl_segmentos,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+10,N2_vlan_acl_segmentos,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+10,N3_vlan_acl_servicios,PC1,PC2,U,4,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+10,N3_vlan_acl_servicios,PC1,PC3,U,4,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+10,N3_vlan_acl_servicios,PC1,PC4,U,4,ICMP,10.1.10.23,ping -n 1 10.1.10.23,ALCANZABLE
+10,N3_vlan_acl_servicios,PC1,PC5,U,4,ICMP,10.1.10.24,ping -n 1 10.1.10.24,ALCANZABLE
+10,N3_vlan_acl_servicios,PC1,TI1,T,2,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+10,N3_vlan_acl_servicios,PC1,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+10,N3_vlan_acl_servicios,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,BLOQUEADO
+10,N3_vlan_acl_servicios,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,BLOQUEADO
+10,N3_vlan_acl_servicios,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,BLOQUEADO
+10,N3_vlan_acl_servicios,TI1,PC1,U,5,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+10,N3_vlan_acl_servicios,TI1,PC2,U,5,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+10,N3_vlan_acl_servicios,TI1,PC3,U,5,ICMP,10.1.10.22,ping -n 1 10.1.10.22,BLOQUEADO
+10,N3_vlan_acl_servicios,TI1,PC4,U,5,ICMP,10.1.10.23,ping -n 1 10.1.10.23,BLOQUEADO
+10,N3_vlan_acl_servicios,TI1,PC5,U,5,ICMP,10.1.10.24,ping -n 1 10.1.10.24,BLOQUEADO
+10,N3_vlan_acl_servicios,TI1,TI2,T,1,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+10,N3_vlan_acl_servicios,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+10,N3_vlan_acl_servicios,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+10,N3_vlan_acl_servicios,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+10,N3_vlan_acl_servicios,SRV-WEB,PC1,U,5,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+10,N3_vlan_acl_servicios,SRV-WEB,PC2,U,5,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+10,N3_vlan_acl_servicios,SRV-WEB,PC3,U,5,ICMP,10.1.10.22,ping -n 1 10.1.10.22,BLOQUEADO
+10,N3_vlan_acl_servicios,SRV-WEB,PC4,U,5,ICMP,10.1.10.23,ping -n 1 10.1.10.23,BLOQUEADO
+10,N3_vlan_acl_servicios,SRV-WEB,PC5,U,5,ICMP,10.1.10.24,ping -n 1 10.1.10.24,BLOQUEADO
+10,N3_vlan_acl_servicios,SRV-WEB,TI1,T,2,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+10,N3_vlan_acl_servicios,SRV-WEB,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+10,N3_vlan_acl_servicios,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+10,N3_vlan_acl_servicios,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+10,N3_vlan_acl_servicios,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+10,N3_vlan_acl_servicios,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+10,N3_vlan_acl_servicios,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),BLOQUEADO
+10,N3_vlan_acl_servicios,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+10,N3_vlan_acl_servicios,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+10,N3_vlan_acl_servicios,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+10,N4_segmento_por_host,PC1,PC2,U,4,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+10,N4_segmento_por_host,PC1,PC3,U,4,ICMP,10.4.0.38,ping -n 1 10.4.0.38,BLOQUEADO
+10,N4_segmento_por_host,PC1,PC4,U,4,ICMP,10.4.0.42,ping -n 1 10.4.0.42,BLOQUEADO
+10,N4_segmento_por_host,PC1,PC5,U,4,ICMP,10.4.0.46,ping -n 1 10.4.0.46,BLOQUEADO
+10,N4_segmento_por_host,PC1,TI1,T,2,ICMP,10.4.0.14,ping -n 1 10.4.0.14,BLOQUEADO
+10,N4_segmento_por_host,PC1,TI2,T,2,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+10,N4_segmento_por_host,PC1,SRV-WEB,S,3,ICMP,10.4.0.2,ping -n 1 10.4.0.2,BLOQUEADO
+10,N4_segmento_por_host,PC1,SRV-DNS,S,3,ICMP,10.4.0.6,ping -n 1 10.4.0.6,BLOQUEADO
+10,N4_segmento_por_host,PC1,SRV-APP,S,3,ICMP,10.4.0.10,ping -n 1 10.4.0.10,BLOQUEADO
+10,N4_segmento_por_host,TI1,PC1,U,5,ICMP,10.4.0.30,ping -n 1 10.4.0.30,BLOQUEADO
+10,N4_segmento_por_host,TI1,PC2,U,5,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+10,N4_segmento_por_host,TI1,PC3,U,5,ICMP,10.4.0.38,ping -n 1 10.4.0.38,BLOQUEADO
+10,N4_segmento_por_host,TI1,PC4,U,5,ICMP,10.4.0.42,ping -n 1 10.4.0.42,BLOQUEADO
+10,N4_segmento_por_host,TI1,PC5,U,5,ICMP,10.4.0.46,ping -n 1 10.4.0.46,BLOQUEADO
+10,N4_segmento_por_host,TI1,TI2,T,1,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+10,N4_segmento_por_host,TI1,SRV-WEB,S,3,ICMP,10.4.0.2,ping -n 1 10.4.0.2,ALCANZABLE
+10,N4_segmento_por_host,TI1,SRV-DNS,S,3,ICMP,10.4.0.6,ping -n 1 10.4.0.6,ALCANZABLE
+10,N4_segmento_por_host,TI1,SRV-APP,S,3,ICMP,10.4.0.10,ping -n 1 10.4.0.10,ALCANZABLE
+10,N4_segmento_por_host,SRV-WEB,PC1,U,5,ICMP,10.4.0.30,ping -n 1 10.4.0.30,BLOQUEADO
+10,N4_segmento_por_host,SRV-WEB,PC2,U,5,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+10,N4_segmento_por_host,SRV-WEB,PC3,U,5,ICMP,10.4.0.38,ping -n 1 10.4.0.38,BLOQUEADO
+10,N4_segmento_por_host,SRV-WEB,PC4,U,5,ICMP,10.4.0.42,ping -n 1 10.4.0.42,BLOQUEADO
+10,N4_segmento_por_host,SRV-WEB,PC5,U,5,ICMP,10.4.0.46,ping -n 1 10.4.0.46,BLOQUEADO
+10,N4_segmento_por_host,SRV-WEB,TI1,T,2,ICMP,10.4.0.14,ping -n 1 10.4.0.14,BLOQUEADO
+10,N4_segmento_por_host,SRV-WEB,TI2,T,2,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+10,N4_segmento_por_host,SRV-WEB,SRV-DNS,S,2,ICMP,10.4.0.6,ping -n 1 10.4.0.6,BLOQUEADO
+10,N4_segmento_por_host,SRV-WEB,SRV-APP,S,2,ICMP,10.4.0.10,ping -n 1 10.4.0.10,BLOQUEADO
+10,N4_segmento_por_host,PC1,SRV-WEB,S,3,HTTP,10.4.0.2,(desde el escritorio del equipo),OK
+10,N4_segmento_por_host,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.4.0.6,(desde el escritorio del equipo),OK
+10,N4_segmento_por_host,PC1,SRV-APP,S,3,HTTP,10.4.0.10,(desde el escritorio del equipo),BLOQUEADO
+10,N4_segmento_por_host,TI1,SRV-WEB,S,3,HTTP,10.4.0.2,(desde el escritorio del equipo),OK
+10,N4_segmento_por_host,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.4.0.6,(desde el escritorio del equipo),OK
+10,N4_segmento_por_host,TI1,SRV-APP,S,3,HTTP,10.4.0.10,(desde el escritorio del equipo),OK
+15,N0_plana,PC1,PC2,U,8,ICMP,10.0.0.24,ping -n 1 10.0.0.24,ALCANZABLE
+15,N0_plana,PC1,PC3,U,8,ICMP,10.0.0.25,ping -n 1 10.0.0.25,ALCANZABLE
+15,N0_plana,PC1,TI1,T,3,ICMP,10.0.0.20,ping -n 1 10.0.0.20,ALCANZABLE
+15,N0_plana,PC1,TI2,T,3,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+15,N0_plana,PC1,SRV-WEB,S,3,ICMP,10.0.0.11,ping -n 1 10.0.0.11,ALCANZABLE
+15,N0_plana,PC1,SRV-DNS,S,3,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+15,N0_plana,PC1,SRV-APP,S,3,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+15,N0_plana,TI1,PC1,U,9,ICMP,10.0.0.23,ping -n 1 10.0.0.23,ALCANZABLE
+15,N0_plana,TI1,PC2,U,9,ICMP,10.0.0.24,ping -n 1 10.0.0.24,ALCANZABLE
+15,N0_plana,TI1,TI2,T,2,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+15,N0_plana,TI1,TI3,T,2,ICMP,10.0.0.22,ping -n 1 10.0.0.22,ALCANZABLE
+15,N0_plana,TI1,SRV-WEB,S,3,ICMP,10.0.0.11,ping -n 1 10.0.0.11,ALCANZABLE
+15,N0_plana,TI1,SRV-DNS,S,3,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+15,N0_plana,TI1,SRV-APP,S,3,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+15,N0_plana,SRV-WEB,PC1,U,9,ICMP,10.0.0.23,ping -n 1 10.0.0.23,ALCANZABLE
+15,N0_plana,SRV-WEB,PC2,U,9,ICMP,10.0.0.24,ping -n 1 10.0.0.24,ALCANZABLE
+15,N0_plana,SRV-WEB,TI1,T,3,ICMP,10.0.0.20,ping -n 1 10.0.0.20,ALCANZABLE
+15,N0_plana,SRV-WEB,TI2,T,3,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+15,N0_plana,SRV-WEB,SRV-DNS,S,2,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+15,N0_plana,SRV-WEB,SRV-APP,S,2,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+15,N0_plana,PC1,SRV-WEB,S,3,HTTP,10.0.0.11,(desde el escritorio del equipo),OK
+15,N0_plana,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.0.0.12,(desde el escritorio del equipo),OK
+15,N0_plana,PC1,SRV-APP,S,3,HTTP,10.0.0.13,(desde el escritorio del equipo),OK
+15,N0_plana,TI1,SRV-WEB,S,3,HTTP,10.0.0.11,(desde el escritorio del equipo),OK
+15,N0_plana,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.0.0.12,(desde el escritorio del equipo),OK
+15,N0_plana,TI1,SRV-APP,S,3,HTTP,10.0.0.13,(desde el escritorio del equipo),OK
+15,N1_vlan_sin_acl,PC1,PC2,U,8,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+15,N1_vlan_sin_acl,PC1,PC3,U,8,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+15,N1_vlan_sin_acl,PC1,TI1,T,3,ICMP,10.1.20.20,ping -n 1 10.1.20.20,ALCANZABLE
+15,N1_vlan_sin_acl,PC1,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+15,N1_vlan_sin_acl,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+15,N1_vlan_sin_acl,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+15,N1_vlan_sin_acl,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+15,N1_vlan_sin_acl,TI1,PC1,U,9,ICMP,10.1.10.20,ping -n 1 10.1.10.20,ALCANZABLE
+15,N1_vlan_sin_acl,TI1,PC2,U,9,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+15,N1_vlan_sin_acl,TI1,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+15,N1_vlan_sin_acl,TI1,TI3,T,2,ICMP,10.1.20.22,ping -n 1 10.1.20.22,ALCANZABLE
+15,N1_vlan_sin_acl,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+15,N1_vlan_sin_acl,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+15,N1_vlan_sin_acl,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+15,N1_vlan_sin_acl,SRV-WEB,PC1,U,9,ICMP,10.1.10.20,ping -n 1 10.1.10.20,ALCANZABLE
+15,N1_vlan_sin_acl,SRV-WEB,PC2,U,9,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+15,N1_vlan_sin_acl,SRV-WEB,TI1,T,3,ICMP,10.1.20.20,ping -n 1 10.1.20.20,ALCANZABLE
+15,N1_vlan_sin_acl,SRV-WEB,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+15,N1_vlan_sin_acl,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+15,N1_vlan_sin_acl,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+15,N1_vlan_sin_acl,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+15,N1_vlan_sin_acl,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+15,N1_vlan_sin_acl,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+15,N1_vlan_sin_acl,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+15,N1_vlan_sin_acl,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+15,N1_vlan_sin_acl,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+15,N2_vlan_acl_segmentos,PC1,PC2,U,8,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+15,N2_vlan_acl_segmentos,PC1,PC3,U,8,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+15,N2_vlan_acl_segmentos,PC1,TI1,T,3,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+15,N2_vlan_acl_segmentos,PC1,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+15,N2_vlan_acl_segmentos,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+15,N2_vlan_acl_segmentos,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+15,N2_vlan_acl_segmentos,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+15,N2_vlan_acl_segmentos,TI1,PC1,U,9,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+15,N2_vlan_acl_segmentos,TI1,PC2,U,9,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+15,N2_vlan_acl_segmentos,TI1,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+15,N2_vlan_acl_segmentos,TI1,TI3,T,2,ICMP,10.1.20.22,ping -n 1 10.1.20.22,ALCANZABLE
+15,N2_vlan_acl_segmentos,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+15,N2_vlan_acl_segmentos,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+15,N2_vlan_acl_segmentos,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+15,N2_vlan_acl_segmentos,SRV-WEB,PC1,U,9,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+15,N2_vlan_acl_segmentos,SRV-WEB,PC2,U,9,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+15,N2_vlan_acl_segmentos,SRV-WEB,TI1,T,3,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+15,N2_vlan_acl_segmentos,SRV-WEB,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+15,N2_vlan_acl_segmentos,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+15,N2_vlan_acl_segmentos,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+15,N2_vlan_acl_segmentos,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+15,N2_vlan_acl_segmentos,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+15,N2_vlan_acl_segmentos,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+15,N2_vlan_acl_segmentos,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+15,N2_vlan_acl_segmentos,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+15,N2_vlan_acl_segmentos,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+15,N3_vlan_acl_servicios,PC1,PC2,U,8,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+15,N3_vlan_acl_servicios,PC1,PC3,U,8,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+15,N3_vlan_acl_servicios,PC1,TI1,T,3,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+15,N3_vlan_acl_servicios,PC1,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+15,N3_vlan_acl_servicios,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,BLOQUEADO
+15,N3_vlan_acl_servicios,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,BLOQUEADO
+15,N3_vlan_acl_servicios,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,BLOQUEADO
+15,N3_vlan_acl_servicios,TI1,PC1,U,9,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+15,N3_vlan_acl_servicios,TI1,PC2,U,9,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+15,N3_vlan_acl_servicios,TI1,TI2,T,2,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+15,N3_vlan_acl_servicios,TI1,TI3,T,2,ICMP,10.1.20.22,ping -n 1 10.1.20.22,ALCANZABLE
+15,N3_vlan_acl_servicios,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+15,N3_vlan_acl_servicios,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+15,N3_vlan_acl_servicios,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+15,N3_vlan_acl_servicios,SRV-WEB,PC1,U,9,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+15,N3_vlan_acl_servicios,SRV-WEB,PC2,U,9,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+15,N3_vlan_acl_servicios,SRV-WEB,TI1,T,3,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+15,N3_vlan_acl_servicios,SRV-WEB,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+15,N3_vlan_acl_servicios,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+15,N3_vlan_acl_servicios,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+15,N3_vlan_acl_servicios,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+15,N3_vlan_acl_servicios,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+15,N3_vlan_acl_servicios,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),BLOQUEADO
+15,N3_vlan_acl_servicios,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+15,N3_vlan_acl_servicios,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+15,N3_vlan_acl_servicios,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+15,N4_segmento_por_host,PC1,PC2,U,8,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+15,N4_segmento_por_host,PC1,PC3,U,8,ICMP,10.4.0.38,ping -n 1 10.4.0.38,BLOQUEADO
+15,N4_segmento_por_host,PC1,TI1,T,3,ICMP,10.4.0.14,ping -n 1 10.4.0.14,BLOQUEADO
+15,N4_segmento_por_host,PC1,TI2,T,3,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+15,N4_segmento_por_host,PC1,SRV-WEB,S,3,ICMP,10.4.0.2,ping -n 1 10.4.0.2,BLOQUEADO
+15,N4_segmento_por_host,PC1,SRV-DNS,S,3,ICMP,10.4.0.6,ping -n 1 10.4.0.6,BLOQUEADO
+15,N4_segmento_por_host,PC1,SRV-APP,S,3,ICMP,10.4.0.10,ping -n 1 10.4.0.10,BLOQUEADO
+15,N4_segmento_por_host,TI1,PC1,U,9,ICMP,10.4.0.30,ping -n 1 10.4.0.30,BLOQUEADO
+15,N4_segmento_por_host,TI1,PC2,U,9,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+15,N4_segmento_por_host,TI1,TI2,T,2,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+15,N4_segmento_por_host,TI1,TI3,T,2,ICMP,10.4.0.22,ping -n 1 10.4.0.22,BLOQUEADO
+15,N4_segmento_por_host,TI1,SRV-WEB,S,3,ICMP,10.4.0.2,ping -n 1 10.4.0.2,ALCANZABLE
+15,N4_segmento_por_host,TI1,SRV-DNS,S,3,ICMP,10.4.0.6,ping -n 1 10.4.0.6,ALCANZABLE
+15,N4_segmento_por_host,TI1,SRV-APP,S,3,ICMP,10.4.0.10,ping -n 1 10.4.0.10,ALCANZABLE
+15,N4_segmento_por_host,SRV-WEB,PC1,U,9,ICMP,10.4.0.30,ping -n 1 10.4.0.30,BLOQUEADO
+15,N4_segmento_por_host,SRV-WEB,PC2,U,9,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+15,N4_segmento_por_host,SRV-WEB,TI1,T,3,ICMP,10.4.0.14,ping -n 1 10.4.0.14,BLOQUEADO
+15,N4_segmento_por_host,SRV-WEB,TI2,T,3,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+15,N4_segmento_por_host,SRV-WEB,SRV-DNS,S,2,ICMP,10.4.0.6,ping -n 1 10.4.0.6,BLOQUEADO
+15,N4_segmento_por_host,SRV-WEB,SRV-APP,S,2,ICMP,10.4.0.10,ping -n 1 10.4.0.10,BLOQUEADO
+15,N4_segmento_por_host,PC1,SRV-WEB,S,3,HTTP,10.4.0.2,(desde el escritorio del equipo),OK
+15,N4_segmento_por_host,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.4.0.6,(desde el escritorio del equipo),OK
+15,N4_segmento_por_host,PC1,SRV-APP,S,3,HTTP,10.4.0.10,(desde el escritorio del equipo),BLOQUEADO
+15,N4_segmento_por_host,TI1,SRV-WEB,S,3,HTTP,10.4.0.2,(desde el escritorio del equipo),OK
+15,N4_segmento_por_host,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.4.0.6,(desde el escritorio del equipo),OK
+15,N4_segmento_por_host,TI1,SRV-APP,S,3,HTTP,10.4.0.10,(desde el escritorio del equipo),OK
+20,N0_plana,PC1,PC2,U,12,ICMP,10.0.0.25,ping -n 1 10.0.0.25,ALCANZABLE
+20,N0_plana,PC1,PC3,U,12,ICMP,10.0.0.26,ping -n 1 10.0.0.26,ALCANZABLE
+20,N0_plana,PC1,TI1,T,4,ICMP,10.0.0.20,ping -n 1 10.0.0.20,ALCANZABLE
+20,N0_plana,PC1,TI2,T,4,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+20,N0_plana,PC1,SRV-WEB,S,3,ICMP,10.0.0.11,ping -n 1 10.0.0.11,ALCANZABLE
+20,N0_plana,PC1,SRV-DNS,S,3,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+20,N0_plana,PC1,SRV-APP,S,3,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+20,N0_plana,TI1,PC1,U,13,ICMP,10.0.0.24,ping -n 1 10.0.0.24,ALCANZABLE
+20,N0_plana,TI1,PC2,U,13,ICMP,10.0.0.25,ping -n 1 10.0.0.25,ALCANZABLE
+20,N0_plana,TI1,TI2,T,3,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+20,N0_plana,TI1,TI3,T,3,ICMP,10.0.0.22,ping -n 1 10.0.0.22,ALCANZABLE
+20,N0_plana,TI1,SRV-WEB,S,3,ICMP,10.0.0.11,ping -n 1 10.0.0.11,ALCANZABLE
+20,N0_plana,TI1,SRV-DNS,S,3,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+20,N0_plana,TI1,SRV-APP,S,3,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+20,N0_plana,SRV-WEB,PC1,U,13,ICMP,10.0.0.24,ping -n 1 10.0.0.24,ALCANZABLE
+20,N0_plana,SRV-WEB,PC2,U,13,ICMP,10.0.0.25,ping -n 1 10.0.0.25,ALCANZABLE
+20,N0_plana,SRV-WEB,TI1,T,4,ICMP,10.0.0.20,ping -n 1 10.0.0.20,ALCANZABLE
+20,N0_plana,SRV-WEB,TI2,T,4,ICMP,10.0.0.21,ping -n 1 10.0.0.21,ALCANZABLE
+20,N0_plana,SRV-WEB,SRV-DNS,S,2,ICMP,10.0.0.12,ping -n 1 10.0.0.12,ALCANZABLE
+20,N0_plana,SRV-WEB,SRV-APP,S,2,ICMP,10.0.0.13,ping -n 1 10.0.0.13,ALCANZABLE
+20,N0_plana,PC1,SRV-WEB,S,3,HTTP,10.0.0.11,(desde el escritorio del equipo),OK
+20,N0_plana,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.0.0.12,(desde el escritorio del equipo),OK
+20,N0_plana,PC1,SRV-APP,S,3,HTTP,10.0.0.13,(desde el escritorio del equipo),OK
+20,N0_plana,TI1,SRV-WEB,S,3,HTTP,10.0.0.11,(desde el escritorio del equipo),OK
+20,N0_plana,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.0.0.12,(desde el escritorio del equipo),OK
+20,N0_plana,TI1,SRV-APP,S,3,HTTP,10.0.0.13,(desde el escritorio del equipo),OK
+20,N1_vlan_sin_acl,PC1,PC2,U,12,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+20,N1_vlan_sin_acl,PC1,PC3,U,12,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+20,N1_vlan_sin_acl,PC1,TI1,T,4,ICMP,10.1.20.20,ping -n 1 10.1.20.20,ALCANZABLE
+20,N1_vlan_sin_acl,PC1,TI2,T,4,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+20,N1_vlan_sin_acl,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+20,N1_vlan_sin_acl,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+20,N1_vlan_sin_acl,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+20,N1_vlan_sin_acl,TI1,PC1,U,13,ICMP,10.1.10.20,ping -n 1 10.1.10.20,ALCANZABLE
+20,N1_vlan_sin_acl,TI1,PC2,U,13,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+20,N1_vlan_sin_acl,TI1,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+20,N1_vlan_sin_acl,TI1,TI3,T,3,ICMP,10.1.20.22,ping -n 1 10.1.20.22,ALCANZABLE
+20,N1_vlan_sin_acl,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+20,N1_vlan_sin_acl,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+20,N1_vlan_sin_acl,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+20,N1_vlan_sin_acl,SRV-WEB,PC1,U,13,ICMP,10.1.10.20,ping -n 1 10.1.10.20,ALCANZABLE
+20,N1_vlan_sin_acl,SRV-WEB,PC2,U,13,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+20,N1_vlan_sin_acl,SRV-WEB,TI1,T,4,ICMP,10.1.20.20,ping -n 1 10.1.20.20,ALCANZABLE
+20,N1_vlan_sin_acl,SRV-WEB,TI2,T,4,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+20,N1_vlan_sin_acl,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+20,N1_vlan_sin_acl,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+20,N1_vlan_sin_acl,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+20,N1_vlan_sin_acl,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+20,N1_vlan_sin_acl,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+20,N1_vlan_sin_acl,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+20,N1_vlan_sin_acl,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+20,N1_vlan_sin_acl,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+20,N2_vlan_acl_segmentos,PC1,PC2,U,12,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+20,N2_vlan_acl_segmentos,PC1,PC3,U,12,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+20,N2_vlan_acl_segmentos,PC1,TI1,T,4,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+20,N2_vlan_acl_segmentos,PC1,TI2,T,4,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+20,N2_vlan_acl_segmentos,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+20,N2_vlan_acl_segmentos,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+20,N2_vlan_acl_segmentos,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+20,N2_vlan_acl_segmentos,TI1,PC1,U,13,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+20,N2_vlan_acl_segmentos,TI1,PC2,U,13,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+20,N2_vlan_acl_segmentos,TI1,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+20,N2_vlan_acl_segmentos,TI1,TI3,T,3,ICMP,10.1.20.22,ping -n 1 10.1.20.22,ALCANZABLE
+20,N2_vlan_acl_segmentos,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+20,N2_vlan_acl_segmentos,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+20,N2_vlan_acl_segmentos,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+20,N2_vlan_acl_segmentos,SRV-WEB,PC1,U,13,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+20,N2_vlan_acl_segmentos,SRV-WEB,PC2,U,13,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+20,N2_vlan_acl_segmentos,SRV-WEB,TI1,T,4,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+20,N2_vlan_acl_segmentos,SRV-WEB,TI2,T,4,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+20,N2_vlan_acl_segmentos,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+20,N2_vlan_acl_segmentos,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+20,N2_vlan_acl_segmentos,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+20,N2_vlan_acl_segmentos,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+20,N2_vlan_acl_segmentos,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+20,N2_vlan_acl_segmentos,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+20,N2_vlan_acl_segmentos,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+20,N2_vlan_acl_segmentos,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+20,N3_vlan_acl_servicios,PC1,PC2,U,12,ICMP,10.1.10.21,ping -n 1 10.1.10.21,ALCANZABLE
+20,N3_vlan_acl_servicios,PC1,PC3,U,12,ICMP,10.1.10.22,ping -n 1 10.1.10.22,ALCANZABLE
+20,N3_vlan_acl_servicios,PC1,TI1,T,4,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+20,N3_vlan_acl_servicios,PC1,TI2,T,4,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+20,N3_vlan_acl_servicios,PC1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,BLOQUEADO
+20,N3_vlan_acl_servicios,PC1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,BLOQUEADO
+20,N3_vlan_acl_servicios,PC1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,BLOQUEADO
+20,N3_vlan_acl_servicios,TI1,PC1,U,13,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+20,N3_vlan_acl_servicios,TI1,PC2,U,13,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+20,N3_vlan_acl_servicios,TI1,TI2,T,3,ICMP,10.1.20.21,ping -n 1 10.1.20.21,ALCANZABLE
+20,N3_vlan_acl_servicios,TI1,TI3,T,3,ICMP,10.1.20.22,ping -n 1 10.1.20.22,ALCANZABLE
+20,N3_vlan_acl_servicios,TI1,SRV-WEB,S,3,ICMP,10.1.30.11,ping -n 1 10.1.30.11,ALCANZABLE
+20,N3_vlan_acl_servicios,TI1,SRV-DNS,S,3,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+20,N3_vlan_acl_servicios,TI1,SRV-APP,S,3,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+20,N3_vlan_acl_servicios,SRV-WEB,PC1,U,13,ICMP,10.1.10.20,ping -n 1 10.1.10.20,BLOQUEADO
+20,N3_vlan_acl_servicios,SRV-WEB,PC2,U,13,ICMP,10.1.10.21,ping -n 1 10.1.10.21,BLOQUEADO
+20,N3_vlan_acl_servicios,SRV-WEB,TI1,T,4,ICMP,10.1.20.20,ping -n 1 10.1.20.20,BLOQUEADO
+20,N3_vlan_acl_servicios,SRV-WEB,TI2,T,4,ICMP,10.1.20.21,ping -n 1 10.1.20.21,BLOQUEADO
+20,N3_vlan_acl_servicios,SRV-WEB,SRV-DNS,S,2,ICMP,10.1.30.12,ping -n 1 10.1.30.12,ALCANZABLE
+20,N3_vlan_acl_servicios,SRV-WEB,SRV-APP,S,2,ICMP,10.1.30.13,ping -n 1 10.1.30.13,ALCANZABLE
+20,N3_vlan_acl_servicios,PC1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+20,N3_vlan_acl_servicios,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+20,N3_vlan_acl_servicios,PC1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),BLOQUEADO
+20,N3_vlan_acl_servicios,TI1,SRV-WEB,S,3,HTTP,10.1.30.11,(desde el escritorio del equipo),OK
+20,N3_vlan_acl_servicios,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.1.30.12,(desde el escritorio del equipo),OK
+20,N3_vlan_acl_servicios,TI1,SRV-APP,S,3,HTTP,10.1.30.13,(desde el escritorio del equipo),OK
+20,N4_segmento_por_host,PC1,PC2,U,12,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+20,N4_segmento_por_host,PC1,PC3,U,12,ICMP,10.4.0.38,ping -n 1 10.4.0.38,BLOQUEADO
+20,N4_segmento_por_host,PC1,TI1,T,4,ICMP,10.4.0.14,ping -n 1 10.4.0.14,BLOQUEADO
+20,N4_segmento_por_host,PC1,TI2,T,4,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+20,N4_segmento_por_host,PC1,SRV-WEB,S,3,ICMP,10.4.0.2,ping -n 1 10.4.0.2,BLOQUEADO
+20,N4_segmento_por_host,PC1,SRV-DNS,S,3,ICMP,10.4.0.6,ping -n 1 10.4.0.6,BLOQUEADO
+20,N4_segmento_por_host,PC1,SRV-APP,S,3,ICMP,10.4.0.10,ping -n 1 10.4.0.10,BLOQUEADO
+20,N4_segmento_por_host,TI1,PC1,U,13,ICMP,10.4.0.30,ping -n 1 10.4.0.30,BLOQUEADO
+20,N4_segmento_por_host,TI1,PC2,U,13,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+20,N4_segmento_por_host,TI1,TI2,T,3,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+20,N4_segmento_por_host,TI1,TI3,T,3,ICMP,10.4.0.22,ping -n 1 10.4.0.22,BLOQUEADO
+20,N4_segmento_por_host,TI1,SRV-WEB,S,3,ICMP,10.4.0.2,ping -n 1 10.4.0.2,ALCANZABLE
+20,N4_segmento_por_host,TI1,SRV-DNS,S,3,ICMP,10.4.0.6,ping -n 1 10.4.0.6,ALCANZABLE
+20,N4_segmento_por_host,TI1,SRV-APP,S,3,ICMP,10.4.0.10,ping -n 1 10.4.0.10,ALCANZABLE
+20,N4_segmento_por_host,SRV-WEB,PC1,U,13,ICMP,10.4.0.30,ping -n 1 10.4.0.30,BLOQUEADO
+20,N4_segmento_por_host,SRV-WEB,PC2,U,13,ICMP,10.4.0.34,ping -n 1 10.4.0.34,BLOQUEADO
+20,N4_segmento_por_host,SRV-WEB,TI1,T,4,ICMP,10.4.0.14,ping -n 1 10.4.0.14,BLOQUEADO
+20,N4_segmento_por_host,SRV-WEB,TI2,T,4,ICMP,10.4.0.18,ping -n 1 10.4.0.18,BLOQUEADO
+20,N4_segmento_por_host,SRV-WEB,SRV-DNS,S,2,ICMP,10.4.0.6,ping -n 1 10.4.0.6,BLOQUEADO
+20,N4_segmento_por_host,SRV-WEB,SRV-APP,S,2,ICMP,10.4.0.10,ping -n 1 10.4.0.10,BLOQUEADO
+20,N4_segmento_por_host,PC1,SRV-WEB,S,3,HTTP,10.4.0.2,(desde el escritorio del equipo),OK
+20,N4_segmento_por_host,PC1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.4.0.6,(desde el escritorio del equipo),OK
+20,N4_segmento_por_host,PC1,SRV-APP,S,3,HTTP,10.4.0.10,(desde el escritorio del equipo),BLOQUEADO
+20,N4_segmento_por_host,TI1,SRV-WEB,S,3,HTTP,10.4.0.2,(desde el escritorio del equipo),OK
+20,N4_segmento_por_host,TI1,SRV-DNS,S,3,DNS (nslookup www.empresa.local),10.4.0.6,(desde el escritorio del equipo),OK
+20,N4_segmento_por_host,TI1,SRV-APP,S,3,HTTP,10.4.0.10,(desde el escritorio del equipo),OK
